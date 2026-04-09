@@ -1,0 +1,37 @@
+[
+  {
+    "portal": "Primary EMR",
+    "type": "Electronic Medical Records",
+    "records": 234,
+    "status": "success",
+    "extracted_at": "2026-04-09T06:16:37.490604"
+  },
+  {
+    "portal": "Scheduling Portal",
+    "type": "Appointment System",
+    "records": 89,
+    "status": "success",
+    "extracted_at": "2026-04-09T06:16:37.490640"
+  },
+  {
+    "portal": "Billing System",
+    "type": "Revenue Cycle",
+    "records": 156,
+    "status": "success",
+    "extracted_at": "2026-04-09T06:16:37.490654"
+  },
+  {
+    "portal": "Reporting Dashboard",
+    "type": "Analytics",
+    "records": 12,
+    "status": "success",
+    "extracted_at": "2026-04-09T06:16:37.490664"
+  },
+  {
+    "portal": "Patient Portal",
+    "type": "Patient Engagement",
+    "records": 567,
+    "status": "success",
+    "extracted_at": "2026-04-09T06:16:37.490673"
+  }
+]

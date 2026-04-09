@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Virtual Environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+config/session.json
+reports/*.xlsx
+reports/*.csv
+reports/*.png
+reports/*.html
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.key
+*.pem
+.env
+config/secret_*.py
+
+# Playwright
+.playwright/
+test-results/
+
+# Temporary files
+*.tmp
+*.temp
